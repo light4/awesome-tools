@@ -25,6 +25,8 @@
 - [Ghostty](https://ghostty.org/) — 具备原生 UI 和 GPU 加速的快速、功能丰富、跨平台终端模拟器。([GitHub](https://github.com/ghostty-org/ghostty))
 - [kitty](https://sw.kovidgoyal.net/kitty/) — 快速、功能丰富且基于 GPU 的终端模拟器。([GitHub](https://github.com/kovidgoyal/kitty))
 - [Volta](https://volta.sh/) — JavaScript 工具链管理器。([GitHub](https://github.com/volta-cli/volta))
+- [fish](https://fishshell.com/) — 智能、易用的命令行 Shell。([GitHub](https://github.com/fish-shell/fish-shell))
+- [Atuin](https://atuin.sh/) — 支持同步和搜索的 Shell 历史记录替代工具。([GitHub](https://github.com/atuinsh/atuin))
 
 ## 开发工具
 
