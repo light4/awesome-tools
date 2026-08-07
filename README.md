@@ -1,6 +1,8 @@
 # Awesome Tools
 
 > A personal, curated list of practical tools for security, development, networking, and daily productivity.
+>
+> [简体中文](README.zh-CN.md)
 
 ## Contents
 
