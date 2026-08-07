@@ -25,6 +25,7 @@
 
 ## Developer tooling
 
+- [Nix](https://nixos.org/) — Reproducible package manager and build system. ([GitHub](https://github.com/NixOS/nix))
 - [uv](https://docs.astral.sh/uv/) — Extremely fast Python package and project manager, written in Rust. ([GitHub](https://github.com/astral-sh/uv))
 
 ## Networking
