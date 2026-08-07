@@ -18,6 +18,7 @@
 - [KeePassXC](https://keepassxc.org/) — 支持 TOTP 的开源跨平台密码管理器。([GitHub](https://github.com/keepassxreboot/keepassxc))
 - [eCapture](https://github.com/gojue/ecapture) — 基于 eBPF 捕获 SSL/TLS 明文，无需安装 CA 证书。
 - [Regex101](https://regex101.com/) — 交互式正则表达式编写、测试与调试工具。
+- [SOPS](https://getsops.io/) — 使用云 KMS、PGP、age 等密钥服务加密密钥文件。([GitHub](https://github.com/getsops/sops))
 
 ## 终端与 Shell
 

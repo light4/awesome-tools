@@ -18,6 +18,7 @@
 - [KeePassXC](https://keepassxc.org/) — Open-source, cross-platform password manager with TOTP support. ([GitHub](https://github.com/keepassxreboot/keepassxc))
 - [eCapture](https://github.com/gojue/ecapture) — Capture SSL/TLS plaintext without installing a CA certificate, using eBPF.
 - [Regex101](https://regex101.com/) — Interactive regular-expression builder, tester, and debugger.
+- [SOPS](https://getsops.io/) — Encrypts secrets files with cloud KMS, PGP, age, and other key services. ([GitHub](https://github.com/getsops/sops))
 
 ## Terminals & shell
 
