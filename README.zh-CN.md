@@ -43,6 +43,7 @@
 
 - [Flameshot](https://flameshot.org/) — 强大且易用的开源截图工具。([GitHub](https://github.com/flameshot-org/flameshot))
 - [Maccy](https://github.com/p0deje/Maccy) — 轻量级 macOS 剪贴板管理器。
+- [Checker Plus for Gmail](https://jasonsavard.com/wiki/Checker_Plus_for_Gmail) — 提供桌面 Gmail 通知和快速收件箱管理的 Chrome 扩展。
 
 ## 移动端
 

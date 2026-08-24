@@ -43,6 +43,7 @@
 
 - [Flameshot](https://flameshot.org/) — Powerful yet simple open-source screenshot software. ([GitHub](https://github.com/flameshot-org/flameshot))
 - [Maccy](https://github.com/p0deje/Maccy) — Lightweight clipboard manager for macOS.
+- [Checker Plus for Gmail](https://jasonsavard.com/wiki/Checker_Plus_for_Gmail) — Chrome extension for desktop Gmail notifications and quick inbox management.
 
 ## Mobile
 
