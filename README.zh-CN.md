@@ -27,6 +27,7 @@
 - [Volta](https://volta.sh/) — JavaScript 工具链管理器。([GitHub](https://github.com/volta-cli/volta))
 - [fish](https://fishshell.com/) — 智能、易用的命令行 Shell。([GitHub](https://github.com/fish-shell/fish-shell))
 - [Atuin](https://atuin.sh/) — 支持同步和搜索的 Shell 历史记录替代工具。([GitHub](https://github.com/atuinsh/atuin))
+- [zoxide](https://github.com/ajeetdsouza/zoxide) — 会学习常用目录的智能 `cd` 命令。
 
 ## 开发工具
 

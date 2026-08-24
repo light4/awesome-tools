@@ -27,6 +27,7 @@
 - [Volta](https://volta.sh/) — JavaScript toolchain manager. ([GitHub](https://github.com/volta-cli/volta))
 - [fish](https://fishshell.com/) — Smart, user-friendly command-line shell. ([GitHub](https://github.com/fish-shell/fish-shell))
 - [Atuin](https://atuin.sh/) — Syncable, searchable shell history replacement. ([GitHub](https://github.com/atuinsh/atuin))
+- [zoxide](https://github.com/ajeetdsouza/zoxide) — Smarter `cd` command that learns your frequently used directories.
 
 ## Developer tooling
 
