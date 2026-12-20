@@ -44,6 +44,7 @@
 - [Flameshot](https://flameshot.org/) — Powerful yet simple open-source screenshot software. ([GitHub](https://github.com/flameshot-org/flameshot))
 - [Maccy](https://github.com/p0deje/Maccy) — Lightweight clipboard manager for macOS.
 - [Checker Plus for Gmail](https://jasonsavard.com/wiki/Checker_Plus_for_Gmail) — Chrome extension for desktop Gmail notifications and quick inbox management.
+- [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Mobile
 
